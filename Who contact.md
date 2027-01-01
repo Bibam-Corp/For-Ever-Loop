@@ -5,4 +5,4 @@ Installer issue : BC
 Want to donate : LTG
 Crash ? : BC
 Musics rights : LTG
-Other questions ? : Join the discord !
+Other questions ? : Join the discord ! (link)

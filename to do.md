@@ -1,0 +1,3 @@
+- chat/quick chat systeme
+- write compilation / installer MD file
+- check if the "no connection" spin clockwise
