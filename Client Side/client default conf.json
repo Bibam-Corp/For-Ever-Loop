@@ -38,7 +38,7 @@
 
     },
     "gamesetup":{
-        "playerpergames":1,
+        "playerpergames":2,
         "expirationdelay":15,
         "killerpergames":1,
         "roundcount":3,
